@@ -1,0 +1,13 @@
+*.lck
+*.bak
+*-backups/
+*-save.pro
+*-save.kicad_pcb
+*-cache.lib
+fp-info-cache
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+_autosave-*
+.DS_Store
